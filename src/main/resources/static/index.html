@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn something new and share what you know with students on SkillSwap.">
+  <meta name="theme-color" content="#f7f7f3">
+  <title>SkillSwap — good at something? Pass it on.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="SkillSwap home"><span class="brand-mark">s<span>s</span></span><span>skill<span class="brand-light">swap</span></span></a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="#discover">Discover</a><a href="#how">How it works</a><a href="#join">Join the swap</a></nav>
+    <a class="nav-cta" href="#join">Start swapping <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> A little knowledge goes a long way</div>
+        <h1>Good at something?<br><span>Pass it on.</span></h1>
+        <p class="hero-text">Learn a new skill from someone down the hall. Share what you know. No fees, no pressure — just students helping students.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#discover">Find your next skill <span aria-hidden="true">↗</span></a><a class="text-link" href="#how">See how it works <span aria-hidden="true">↓</span></a></div>
+        <div class="community-proof"><div class="avatar-stack" aria-hidden="true"><span>J</span><span>M</span><span>A</span><span>K</span></div><p><strong>480+ students</strong><br>already learning together</p></div>
+      </div>
+      <div class="hero-art" aria-label="An illustration of student learning cards">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-spark spark-a">✳</div><div class="art-spark spark-b">✳</div>
+        <div class="floating-note note-top"><span class="note-icon coral">✎</span><span><strong>Teach what you know</strong><small>Your skills have value</small></span><span class="note-arrow">↗</span></div>
+        <div class="hero-card"><div class="card-topline"><span class="tiny-pill"><span></span> SKILL OF THE WEEK</span><span class="bookmark">☆</span></div><div class="hero-illustration"><div class="blob blob-back"></div><div class="window"><div class="window-bar"><i></i><i></i><i></i></div><div class="window-lines"><b></b><b></b><b></b></div><div class="window-cursor">↖</div></div><div class="illustration-star">✦</div></div><div class="hero-card-bottom"><div><small>CREATIVE + TECH</small><h3>Web development</h3></div><span class="round-arrow">↗</span></div></div>
+        <div class="floating-note note-bottom"><div class="tiny-avatars"><span>R</span><span>T</span></div><span><strong>Better together</strong><small>One swap at a time</small></span><span class="note-smile">☺</span></div>
+        <div class="art-caption">YOUR NEXT CHAPTER STARTS HERE <span>✳</span></div>
+      </div>
+      <div class="hero-bottom"><span>MADE FOR THE CURIOUS</span><span class="hero-bottom-line"></span><span>YOUR CAMPUS. YOUR COMMUNITY.</span></div>
+    </section>
+
+    <section class="discover section-wrap" id="discover">
+      <div class="section-heading"><div><div class="eyebrow">THE GOOD STUFF <span class="heading-star">✳</span></div><h2>Pick up a new <span>superpower.</span></h2></div><p>Little things you’ve always wanted to learn? Someone nearby already knows how.</p></div>
+      <div class="skill-toolbar"><div class="filter-tabs" role="group" aria-label="Filter skills"><button class="filter-tab active" data-category="All">Everything <span>08</span></button><button class="filter-tab" data-category="Creative">Creative</button><button class="filter-tab" data-category="Technology">Tech</button><button class="filter-tab" data-category="Communication">People skills</button><button class="filter-tab" data-category="Languages">Languages</button></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="skill-search" type="search" placeholder="Find a skill..." aria-label="Search skills"><kbd>/</kbd></label></div>
+      <div class="skills-grid" id="skills-grid" aria-live="polite"><div class="loading-state">Finding good things to learn...</div></div>
+      <p class="empty-state" id="empty-state" hidden>No skills found. Try another search or filter.</p>
+      <div class="discover-footer"><span>GOOD THINGS HAPPEN WHEN YOU SHARE.</span><a href="#join">Got something to teach? <span>Join the swap ↗</span></a></div>
+    </section>
+
+    <section class="how-section" id="how"><div class="how-inner"><div class="eyebrow">NO BIG DEAL <span class="heading-star">✳</span></div><div class="how-heading"><h2>Easy as <span>one, two,</span><br>see you there.</h2><p>Turns out learning from a real person is kind of the best. Here’s all it takes.</p></div><div class="steps"><article class="step"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Find your thing</h3><p>Browse the skills on offer. Pick something you’re excited to learn, or find someone who wants to learn from you.</p><span class="step-doodle">✳</span></article><article class="step"><span class="step-number">02</span><div class="step-icon">↗</div><h3>Make the match</h3><p>Tell us what you can teach and what you want to learn. We’ll help you find your kind of people.</p><span class="step-doodle step-doodle-two">✳</span></article><article class="step"><span class="step-number">03</span><div class="step-icon">☺</div><h3>Meet &amp; swap</h3><p>Grab a coffee, find a spot on campus and share a little know-how. That’s really it.</p><span class="step-doodle">✳</span></article></div></div></section>
+
+    <section class="join-section" id="join"><div class="join-aside"><div class="eyebrow">YOUR TURN <span class="heading-star">✳</span></div><h2>Everyone’s got<br><span>a thing.</span></h2><p>You don’t have to be an expert. You just need to be one step ahead of someone else.</p><div class="quote-card"><div class="quote-mark">“</div><blockquote>The best thing I learned this semester wasn’t in a lecture hall.</blockquote><div class="quote-person"><span class="quote-avatar">M</span><span><strong>Maya R.</strong><small>Swapped photography for Spanish</small></span></div><div class="quote-stars">✳ &nbsp; ✳ &nbsp; ✳</div></div></div>
+      <div class="join-form-wrap"><div class="form-heading"><div class="form-sticker">✳</div><div><span class="form-kicker">LET’S GET YOU CONNECTED</span><h3>Make a little swap.</h3><p>Tell us what you’ve got and what you’re after.</p></div></div><form id="swap-form"><label class="field-label" for="name">YOUR NAME</label><input id="name" name="name" type="text" maxlength="80" placeholder="What should we call you?" autocomplete="name" required><div class="form-row"><div class="form-field"><label class="field-label" for="teachSkill">I CAN TEACH <span>✳</span></label><input id="teachSkill" name="teachSkill" type="text" maxlength="100" placeholder="e.g. making a great playlist" required></div><div class="form-field"><label class="field-label" for="learnSkill">I WANT TO LEARN <span>↗</span></label><input id="learnSkill" name="learnSkill" type="text" maxlength="100" placeholder="e.g. how to code" required></div></div><label class="checkbox-line"><input type="checkbox" required><span class="custom-check" aria-hidden="true">✓</span><span>I’m happy for the SkillSwap team to follow up about my match.</span></label><button class="button button-dark submit-button" type="submit"><span>Find my match</span><span aria-hidden="true">↗</span></button><p class="form-message" id="form-message" role="status" aria-live="polite"></p><p class="privacy-note">Just between us. Your details stay with the SkillSwap community.</p></form></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">s<span>s</span></span><span>skill<span class="brand-light">swap</span></span></a><span class="footer-note">A campus is better when we learn from each other.</span><div class="footer-right"><a href="#discover">Find a skill</a><a href="#join">Teach a skill ↗</a><span>© 2025 SKILLSWAP</span></div></footer>
+</body>
+</html>
