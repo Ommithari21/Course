@@ -3,6 +3,6 @@ publish = "src/main/resources/static"
 
 [[redirects]]
 from = "/api/*"
-to = "https://your-skillswap-api.example/api/:splat"
+to = "https://course-8kys.onrender.com/api/:splat"
 status = 200
 force = true
